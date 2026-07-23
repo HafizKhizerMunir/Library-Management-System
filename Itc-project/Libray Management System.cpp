@@ -5,7 +5,7 @@ void menu()
 {
 	cout << "1: Add Book\n2: Display All Books\n3: Search Book(Linearly)";
 	cout << "\n4: Sort Books(By ID)\n5: Search Book(Binary)\n";
-	cout << "6: Show Most Expensive Book\n7: Show Cheapest Bool\n8: Show Average Book Price";
+	cout << "6: Show Most Expensive Book\n7: Show Cheapest Book\n8: Show Average Book Price";
 	cout << "\n9: Exit: ";
 }
 int main()
