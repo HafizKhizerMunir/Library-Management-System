@@ -1,6 +1,6 @@
 # Library Management System
 
-A simple console-based **Library Management System** built in **C++**. It allows users to add, view, search, and sort book records, along with basic price statistics — all through an easy-to-use menu.
+A simple console-based Library Management System built in C++. It allows users to add, view, search, and sort book records, along with basic price statistics — all through an easy-to-use menu.
 
 ## Features
 
@@ -27,7 +27,33 @@ A simple console-based **Library Management System** built in **C++**. It allows
 
 ## Usage
 
-When you run the program, you'll see a menu with options to add a book, display all books, search (linear or binary), sort by ID, view the most expensive/cheapest book, see the average price, or exit.
+When you run the program, you'll see a menu like this:
+
+![Menu](Images/Menu.png)
+
+### Adding a Book
+
+Enter the book's name, author, ID, and price to add it to the system.
+
+![Add Book](Images/Add-Book.png)
+
+### Displaying All Books
+
+View every book currently stored, in a clean tabular format.
+
+![Display All Books](Images/Display-All.png)
+
+### Searching for a Book
+
+Search linearly or with binary search (after sorting) using the Book ID.
+
+![Search Book](Images/Search-Book.png)
+
+### Viewing Price Statistics
+
+Check the most expensive book, cheapest book, and average price across all records.
+
+![Statistics](Images/Statistics.png)
 
 ## Limitations
 
@@ -36,4 +62,4 @@ When you run the program, you'll see a menu with options to add a book, display 
 
 ## Author
 
-**Hafiz Khizer Munir**
+Hafiz Khizer Munir
